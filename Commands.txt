@@ -1,0 +1,36 @@
+Linux Basics - Manikanta
+Run commands in Ubuntu. Commands reflect the supplied screenshots.
+
+Task 1: Creating and Renaming Files/Directories
+mkdir test_dir
+cd test_dir/
+touch example.txt
+ls
+mv example.txt renamed_example.txt
+ls
+
+Task 2: Viewing File Contents
+cat /etc/passwd
+head -n 5 /etc/passwd
+tail -n 5 /etc/passwd
+
+Task 3: Searching for Patterns
+grep 'root' /etc/passwd
+
+Task 4: Zipping and Unzipping
+zip -r test_dir.zip test_dir
+unzip test_dir.zip -d unzipped_dir
+
+Task 5: Downloading Files
+wget https://example.com
+
+Task 6: Changing Permissions
+touch secure.txt
+chmod 444 secure.txt
+ls -l secure.txt
+
+Task 7: Working with Environment Variables
+export MY_VAR='Hello, Linux!'
+printenv MY_VAR
+
+Task 6: chmod 444 was executed; the Windows-mounted drive displayed -r-xr-xr-x. See the documented environment limitation.
